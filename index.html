@@ -12,22 +12,49 @@
 </head>
 
 <body>
-    <header>
-        <img src="images/logo.svg" alt="logo gamescom">
-        <div class="nav" id="js-header_nav"></div>
-    </header>
+    <nav class="side-nav" id="js-side-nav">
+        <div class="top">
+            <div class="close" id="js-side-nav-close"></div>
+        </div>
 
-    <main>
-        <section class="countdown">
-            <p id="js-countdown"></p>
-            <p>till next edition</p>
-        </section>
+        <div class="bottom">
+            <div class="image" id="js-side-nav-image"></div>
+            <div class="text" id="js-side-nav-text"></div>
 
-    </main>
+        </div>
+    </nav>
 
-    <footer>
+    <div class="body" id="js-body">
+        <header>
+            <img src="images/logo.svg" alt="logo gamescom">
+            <div class="nav" id="js-header_nav"></div>
+        </header>
 
-    </footer>
+        <main>
+            <section class="countdown">
+                <strong id="js-countdown"></strong>
+                <p>till next edition</p>
+            </section>
+
+            <section class="filter">
+                <label for="stages-filter">Stages:</label>
+                <select name="stages" id="stage-filter">
+                    <option value="all-stages">--All Stages--</option>
+                    <option value="Innovation Stage">Innovation Stage</option>
+                    <option value="Main Showcase Stage">Main Showcase Stage</option>
+                    <option value="Visionary Stage">Visionary Stage</option>
+                    <option value="Virtual Stage">Virtual Stage</option>
+                </select>
+            </section>
+
+            <section class="events-container" id="js-events-container"></section>
+
+        </main>
+
+        <footer>
+            <p>Copyrights by Arteveldehogeschool, all rights reserved. Developed by Arnout Hennion</p>
+        </footer>
+    </div>
 
     <script src="js/data.js"></script>
     <script src="js/main.js"></script>
