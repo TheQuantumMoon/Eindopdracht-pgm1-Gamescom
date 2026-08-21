@@ -15,26 +15,26 @@
 
   // countdown ------------------------------------------------------------------
   const $countdown = document.getElementById("js-countdown");
-  const countDownMilliseconds = 1787731200000;
+  const countDownMilliseconds = 1797731200000;
 
   function countdown() {
     const currentDate = new Date();
     const timeLeftMilliseconds = countDownMilliseconds - currentDate.getTime();
     const countDownDays = Math.floor(timeLeftMilliseconds / 86400000);
     const countDownHours = Math.floor(
-      (timeLeftMilliseconds % 86400000) / 3600000
+      (timeLeftMilliseconds % 86400000) / 3600000,
     );
     const countDownMinutes = Math.floor(
-      ((timeLeftMilliseconds % 86400000) % 3600000) / 60000
+      ((timeLeftMilliseconds % 86400000) % 3600000) / 60000,
     );
     const countDownSeconds = Math.floor(
-      (((timeLeftMilliseconds % 86400000) % 3600000) % 60000) / 1000
+      (((timeLeftMilliseconds % 86400000) % 3600000) % 60000) / 1000,
     );
 
     $countdown.innerHTML = `${countDownDays}days ${String(
-      countDownHours
+      countDownHours,
     ).padStart(2, "0")}h ${String(countDownMinutes).padStart(2, 0)}m ${String(
-      countDownSeconds
+      countDownSeconds,
     ).padStart(2, "0")}s`;
   }
 
